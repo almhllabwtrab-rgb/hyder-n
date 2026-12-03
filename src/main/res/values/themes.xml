@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AlMizanLawFirm" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/navy_primary</item>
+    </style>
+
+    <style name="Theme.AlMizanLawFirm.Alarm" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/navy_dark</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

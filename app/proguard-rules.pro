@@ -1,0 +1,2 @@
+-keep class com.almizan.lawfirm.data.local.entity.** { *; }
+-keepattributes Signature,InnerClasses,EnclosingMethod

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الميزان لإدارة المحاماة</string>
+    <string name="alarm_channel_name">تنبيهات الجلسات القضائية العاجلة</string>
+    <string name="alarm_channel_desc">منبه ملء الشاشة قبل موعد الجلسة بيوم واحد</string>
+    <string name="biometric_title">تأكيد الهوية المهنية</string>
+    <string name="biometric_subtitle">استخدم بصمة الإصبع للوصول إلى ملفات الموكلين</string>
+    <string name="dismiss_alarm">تأكيد الاستلام وإيقاف الرنين</string>
+    <string name="snooze_alarm">غفوة ١٥ دقيقة</string>
+</resources>
